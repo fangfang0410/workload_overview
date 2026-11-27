@@ -1,0 +1,17 @@
+# Sensitive Configuration & Credentials
+config.php
+
+# User Uploads & Attachments
+uploads/
+uploads/*
+
+# Server & Environment Specific Files
+web.config
+.codex/
+dca.html
+
+# Logs & Temp Files
+*.log
+debug_*.txt
+debug_*.php
+test_*.php
